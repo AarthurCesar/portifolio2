@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "id": "ytmusic-lyrics-translator",
+      "title": "YTMusic Lyrics Translator",
+      "description": "Extensão para browsers que exibe letras do YouTube Music com tradução em tempo real.",
+      "longDescription": "Uma extensão para Opera, Chrome, Edge e Brave que integra letras de músicas ao YouTube Music com suporte a tradução automática. Desenvolvida com TypeScript e a Chrome Extension API, oferece uma experiência fluida sem deixar a página do player.",
+      "tags": ["TypeScript", "Browser Extension", "Chrome API", "i18n"],
+      "category": "extension",
+      "desktopImage": "",
+      "mobileImage": "",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/AarthurCesar/YTMusic-Lyrics-Translator",
+      "featured": true,
+      "order": 1,
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "inees-costa-hairstudio",
+      "title": "Inês Costa Hairstudio",
+      "description": "Site profissional para salão de beleza com galeria de trabalhos e agendamento.",
+      "longDescription": "Plataforma web para salão de beleza com galeria de fotos de trabalhos realizados, seção de serviços, formulário de contato e integração com redes sociais. Design elegante e responsivo focado em conversão.",
+      "tags": ["HTML", "CSS", "JavaScript", "Responsive"],
+      "category": "web",
+      "desktopImage": "",
+      "mobileImage": "",
+      "liveUrl": "",
+      "githubUrl": "https://github.com/AarthurCesar/IneesCostaHairstudio",
+      "featured": true,
+      "order": 2,
+      "createdAt": "2024-01-01"
+    }
+  ]
+}
